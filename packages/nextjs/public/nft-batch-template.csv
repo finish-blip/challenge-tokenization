@@ -1,0 +1,4 @@
+﻿name,description,image,attributes
+My First NFT,This is my first custom NFT,image1.jpg,"[{""trait_type"":""Background"",""value"":""Blue""},{""trait_type"":""Rarity"",""value"":""Common""},{""trait_type"":""Type"",""value"":""Digital Art""}]"
+My Second NFT,This is my second custom NFT,image2.jpg,"[{""trait_type"":""Background"",""value"":""Red""},{""trait_type"":""Rarity"",""value"":""Rare""},{""trait_type"":""Type"",""value"":""Digital Art""}]"
+My Third NFT,This is my third custom NFT,image3.jpg,"[{""trait_type"":""Background"",""value"":""Green""},{""trait_type"":""Rarity"",""value"":""Epic""},{""trait_type"":""Type"",""value"":""Animation""}]"
